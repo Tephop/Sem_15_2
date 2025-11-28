@@ -1,0 +1,8 @@
+C:\Users\UPN\Desktop\Sem15_Practica_\ejemplo_15sem\ejemplo_15sem\bin\Debug\ejemplo_15sem.exe.config
+C:\Users\UPN\Desktop\Sem15_Practica_\ejemplo_15sem\ejemplo_15sem\bin\Debug\ejemplo_15sem.exe
+C:\Users\UPN\Desktop\Sem15_Practica_\ejemplo_15sem\ejemplo_15sem\bin\Debug\ejemplo_15sem.pdb
+C:\Users\UPN\Desktop\Sem15_Practica_\ejemplo_15sem\ejemplo_15sem\obj\Debug\ejemplo_15sem.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\Sem15_Practica_\ejemplo_15sem\ejemplo_15sem\obj\Debug\ejemplo_15sem.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\Sem15_Practica_\ejemplo_15sem\ejemplo_15sem\obj\Debug\ejemplo_15sem.exe
+C:\Users\UPN\Desktop\Sem15_Practica_\ejemplo_15sem\ejemplo_15sem\obj\Debug\ejemplo_15sem.pdb
+C:\Users\UPN\Desktop\Sem15_Practica_\ejemplo_15sem\ejemplo_15sem\obj\Debug\ejemplo_15sem.exe.config

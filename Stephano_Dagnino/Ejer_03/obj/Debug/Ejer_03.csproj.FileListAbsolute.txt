@@ -1,0 +1,8 @@
+C:\Users\UPN\Desktop\Sem15_Practica_\Stephano_Dagnino\Ejer_03\bin\Debug\Ejer_03.exe.config
+C:\Users\UPN\Desktop\Sem15_Practica_\Stephano_Dagnino\Ejer_03\bin\Debug\Ejer_03.exe
+C:\Users\UPN\Desktop\Sem15_Practica_\Stephano_Dagnino\Ejer_03\bin\Debug\Ejer_03.pdb
+C:\Users\UPN\Desktop\Sem15_Practica_\Stephano_Dagnino\Ejer_03\obj\Debug\Ejer_03.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\Sem15_Practica_\Stephano_Dagnino\Ejer_03\obj\Debug\Ejer_03.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\Sem15_Practica_\Stephano_Dagnino\Ejer_03\obj\Debug\Ejer_03.exe
+C:\Users\UPN\Desktop\Sem15_Practica_\Stephano_Dagnino\Ejer_03\obj\Debug\Ejer_03.pdb
+C:\Users\UPN\Desktop\Sem15_Practica_\Stephano_Dagnino\Ejer_03\obj\Debug\Ejer_03.exe.config
